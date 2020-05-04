@@ -25,3 +25,5 @@ cd MyProject
 ```
 dotnet new bizzpomicroservice -n <name-of-your-microservice>
 ```
+
+Now you can open your project on Visual Studio. Follow this [link](https://github.com/markglibres/dotnetcore-service-template/wiki/Getting-Started) on how to run your project.
