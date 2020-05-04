@@ -42,8 +42,8 @@ Go to the console log, you should see messages when data is saved to in-memory d
   services.AddSqlDatabase(configuration);
 ```
 3. Next step is to run migrations (initial migration has already been added on the solution). We have two options here:
-	a. run Update-Database command on Package Manager Console (won't be discussed here)
-	b. update code to run automigration
+	* run Update-Database command on Package Manager Console (won't be discussed here)
+	* update code to run automigration
 
     On this guide, we will  do the automigration.
    *  Open the file [BizzPo.Presentation.Common/Configs/HostBuilderConfiguration.cs](https://github.com/markglibres/dotnetcore-service-template/blob/master/src/templates/BizzPo.Presentation.Common/Configs/HostBuilderConfiguration.cs)
