@@ -83,4 +83,4 @@ services.AddDbPublishEvents(configuration);
 4. Build and run the API. Call the create new client endpoint and explore your database data.
 
 ## Update sample code to publish integration events to Azure Service Bus
-**work in progress... coming soon...or perhaps you can help me... **
+**documentation is work in progress but sample code is working.... or perhaps you can help me... **
