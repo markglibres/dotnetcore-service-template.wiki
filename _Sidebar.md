@@ -1,7 +1,7 @@
 # Overview
-### [Quick start](Quick-start)	 
  [Home](Home)	
+ [Install template](How-to-install-template) 
 
- [Install template](How-to-install-template)	
-  
+### Quick start	 
+ 
  [Getting Started](Getting-Started) 
