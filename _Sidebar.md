@@ -9,6 +9,8 @@
 
  [Subscriber](Topic-Subscriber)
 
+ [GRpc](GRpc)
+
 ### Events Publisher
 
  [Use SQL](Integration-Events-SQL)
