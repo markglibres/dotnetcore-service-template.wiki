@@ -54,4 +54,4 @@ Go to the console log, you should see messages when data is saved to in-memory d
    ```
 4. Build and run the API. Call the create new client endpoint and explore your database data.
 
-Follow this [lnk](https://github.com/markglibres/dotnetcore-service-template/wiki/Integration-Events) on how to configure integration events publisher
+Follow this [link](https://github.com/markglibres/dotnetcore-service-template/wiki/Integration-Events) on how to configure integration events publisher
