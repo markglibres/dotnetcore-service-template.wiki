@@ -44,3 +44,5 @@ If you haven't installed the template yet, please follow the instructions [here.
    ```
  5. Insert sample records on the database. The "MessageType" field should match with your event's class type name "AccountCreatedEvent" and the "Topic" field should match with your config "test".
 6. Build and run the Subscriber. You should see logs on the console that the message has been received and handled.
+
+Follow this [link](https://github.com/markglibres/dotnetcore-service-template/wiki/Integration-Events-Subscriber-Azure-Service-Bus) to subscribe events from Azure Service Bus
