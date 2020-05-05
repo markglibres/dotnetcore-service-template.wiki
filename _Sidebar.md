@@ -7,4 +7,6 @@
  
  [Getting Started](Getting-Started) 
 
- [Publish Integration Events](Integration-Events-(Publisher))
+ [Integration Events - SQL](Integration-Events-SQL)
+
+ [Integration Events - Azure Service Bus](Integration-Events-Azure-Service-Bus)
