@@ -7,4 +7,4 @@
  
  [Getting Started](Getting-Started) 
 
- [Integration Events](Integration-Events)
+ [Publish Integration Events](Integration-Events)
