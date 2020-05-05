@@ -41,3 +41,7 @@ If you want to use local SQL database instead, click [here](https://github.com/m
    //host.Services.AutoMigrateDevIntegrationEventsDb();   
    ```
 5. Build and run the API. Call the create new client endpoint and explore your Azure Service Bus messages
+
+Follow this [link](https://github.com/markglibres/dotnetcore-service-template/wiki/Integration-Events-SQL) on how to configure integration service to save messages to local SQL. 
+
+Or click [here](https://github.com/markglibres/dotnetcore-service-template/wiki/Topic-Subscriber) to subscribe events
