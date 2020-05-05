@@ -9,7 +9,7 @@
 
  [Topic Subscriber](Topic-Subscriber)
 
-### Integration Events Service 
+### Publish Integration Events
 
  [Use SQL](Integration-Events-SQL)
 
