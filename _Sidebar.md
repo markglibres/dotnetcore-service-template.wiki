@@ -7,6 +7,8 @@
  
  [Getting Started](Getting-Started) 
 
- [Integration Events - SQL](Integration-Events-SQL)
+### Integration Events Service 
 
- [Integration Events - Azure Service Bus](Integration-Events-Azure-Service-Bus)
+ [Use SQL](Integration-Events-SQL)
+
+ [Use Azure Service Bus](Integration-Events-Azure-Service-Bus)
