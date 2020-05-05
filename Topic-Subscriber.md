@@ -20,3 +20,8 @@ The project template has a default implementation of the event listern. Adding a
 	```
 3. Create your handler for "AccountCreatedEvent" on the application layer. (a simple log to console should do)
 4. Run the subscriber project. You should see from console that your message was received and handled.
+
+Follow this [link](https://github.com/markglibres/dotnetcore-service-template/wiki/Integration-Events-Subscriber-SQL) to subscribe events from local SQL
+
+Follow this [link](https://github.com/markglibres/dotnetcore-service-template/wiki/Integration-Events-Subscriber-Azure-Service-Bus) to subscribe events from Azure Service Bus
+
