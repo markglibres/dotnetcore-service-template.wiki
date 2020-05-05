@@ -1,5 +1,7 @@
 If you haven't installed the template yet, please follow the instructions [here.](https://github.com/markglibres/dotnetcore-service-template/wiki/How-to-install-template)
 
+If you want to use local SQL database instead, click [here](https://github.com/markglibres/dotnetcore-service-template/wiki/Integration-Events-SQL).
+
 ## Update sample code to publish integration events to Azure Service Bus
 1. Update appsettings.json from project Presentation.Api and add your Azure Service Bus connection string
 	```
