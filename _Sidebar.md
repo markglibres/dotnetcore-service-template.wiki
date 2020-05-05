@@ -3,9 +3,9 @@
 
  [Install template](How-to-install-template) 
 
-### Quick start	 
+### Getting Started
  
- [Getting Started](Getting-Started) 
+ [API](Getting-Started) 
 
 ### Integration Events Service 
 
