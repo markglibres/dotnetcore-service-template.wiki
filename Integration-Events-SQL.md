@@ -46,6 +46,6 @@ If you want to use Azure Service Bus, click [here](https://github.com/markglibre
 5. Build and run the API. Call the create new client endpoint and explore your database data.
  
 
-Follow this [link](https://github.com/markglibres/dotnetcore-service-template/wiki/Integration-Events-Azure-Service-Bus) on how to configure integration events publisher to publish events to Azure Service Bus. 
+Follow this [link](https://github.com/markglibres/dotnetcore-service-template/wiki/Integration-Events-Azure-Service-Bus) on how to configure integration service to publish to Azure Service Bus. 
 
 Or click [here](https://github.com/markglibres/dotnetcore-service-template/wiki/Topic-Subscriber) to subscribe events
