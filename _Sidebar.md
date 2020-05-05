@@ -5,7 +5,7 @@
 
 ### Getting Started
  
- [API](Getting-Started) 
+ [API](API) 
 
 ### Integration Events Service 
 
