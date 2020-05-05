@@ -41,3 +41,5 @@ If you want to use local SQL database instead, click [here](https://github.com/m
    //host.Services.AutoMigrateDevIntegrationEventsDb();   
    ```
 5. Build and run the Subscriber. You should see logs on the console that the message has been received and handled.
+
+Follow this [link](https://github.com/markglibres/dotnetcore-service-template/wiki/Integration-Events-Subscriber-SQL) to subscribe events from local SQL
