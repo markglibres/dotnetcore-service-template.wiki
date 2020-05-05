@@ -54,33 +54,4 @@ Go to the console log, you should see messages when data is saved to in-memory d
    ```
 4. Build and run the API. Call the create new client endpoint and explore your database data.
 
-## Update sample code to write Integration Events to SQL server
-		
-1. Update appsettings.json from project Presentation.Api and add your sql server's connection string
-```
-"ConnectionStrings": {
-	"DefaultConnection": "Server=(local);Initial Catalog={your-api-database}Persist Security Info=False;User ID=sa;Password={your-strong-password}",
-	"IntegrationEventsDb": "Server=(local);Initial Catalog={your-integration-database}Persist Security Info=False;User ID=sa;Password={your-strong-password}",
-}
-```
-2. Update service registrations (to use SQL instead of in-memory) by opening the file [BizzPo.Presentation.Common/Configs/ServicesConfiguration.cs](https://github.com/markglibres/dotnetcore-service-template/blob/master/src/templates/BizzPo.Presentation.Common/Configs/ServicesConfiguration.cs) and edit with the new code below
-```
-//services.AddInMemoryPublishEvents();
-services.AddDbPublishEvents(configuration);
-// OR services.AddAzurePublishEvents(Configuration);
-```
-3. Next step is to run migrations (initial migration has already been added on the solution). We have two options here:
-	* run Update-Database command on Package Manager Console (won't be discussed here)
-	* update code to run automigration
-
-    On this guide, we will  do the automigration.
-   *  Open the file [BizzPo.Presentation.Common/Configs/HostBuilderConfiguration.cs](https://github.com/markglibres/dotnetcore-service-template/blob/master/src/templates/BizzPo.Presentation.Common/Configs/HostBuilderConfiguration.cs)
-   * Uncomment the code that calls Migrate() method for dev database
-   ```
-   //uncomment if you want to use auto migrate database for integration events with db
-   host.Services.AutoMigrateDevIntegrationEventsDb();   
-   ```
-4. Build and run the API. Call the create new client endpoint and explore your database data.
-
-## Update sample code to publish integration events to Azure Service Bus
-**documentation is work in progress but sample code is working.... or perhaps you can help me... **
+Follow this [lnk](https://github.com/markglibres/dotnetcore-service-template/wiki/Integration-Events) on how to configure integration events publisher
