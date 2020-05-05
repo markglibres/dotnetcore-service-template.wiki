@@ -7,6 +7,8 @@
  
  [API](API) 
 
+ [Topic Subscriber](Topic-Subscriber)
+
 ### Integration Events Service 
 
  [Use SQL](Integration-Events-SQL)
