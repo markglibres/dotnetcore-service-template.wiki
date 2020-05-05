@@ -1,6 +1,6 @@
-
-
 If you haven't installed the template yet, please follow the instructions [here.](https://github.com/markglibres/dotnetcore-service-template/wiki/How-to-install-template)
+
+If you want to use Azure Service Bus, click [here](https://github.com/markglibres/dotnetcore-service-template/wiki/Integration-Events-Azure-Service-Bus).
 
 ## Update sample code to write Integration Events to SQL server
 		
