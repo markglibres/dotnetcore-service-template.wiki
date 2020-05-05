@@ -38,7 +38,7 @@ The project template includes some code implementations of the following:
 3. Domain Service
 	* In-memory with Mediatr
 
-They were included for reference and should not limit anyone to create their own implementations or inherit from the existing class. They're also used on the next wiki pages to demonstrate how loosely-coupled the structure is by switching different implementations without the core logic of the app. It can also be used for automated-testings where you need to mock the service bus or the repositories. 
+They were included for reference and should not limit anyone to create their own implementations or inherit from the existing class. They're also used on the next wiki pages to demonstrate how loosely-coupled the structure is by switching different implementations without affecting the core logic of the app. It can also be used for automated-testings where you need to mock the service bus or the repositories. 
 
 Click [here](https://github.com/markglibres/dotnetcore-service-template/wiki/API) to get started.
 
