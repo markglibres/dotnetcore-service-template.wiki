@@ -3,7 +3,7 @@
 
  [Install template](How-to-install-template) 
 
-### Getting Started
+### Presentation Layers
  
  [API](API) 
 
