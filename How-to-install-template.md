@@ -26,4 +26,20 @@ cd MyProject
 dotnet new bizzpomicroservice -n <name-of-your-microservice>
 ```
 
-Now you can open your project on Visual Studio. Follow this [link](https://github.com/markglibres/dotnetcore-service-template/wiki/API) on how to run your API project.
+### Sample codes
+The project template includes some code implementations of the following:
+1. Repository
+	* In-memory
+	* SQL with Entity Framework
+2. PubSub
+	* In-memory
+	* Local SQL 
+	* Azure Service Bus
+3. Domain Service
+	* In-memory with Mediatr
+
+They were included for reference and should not limit anyone to create their own implementations. They're also used on the next wiki pages to demonstrate how loosely-coupled the structure is by switching different implementations without the core logic of the app. It can also be used for automated-testings where you need to mock the service bus or the repositories. 
+
+Click [here](https://github.com/markglibres/dotnetcore-service-template/wiki/API) to get started.
+
+Now you can open your project on Visual Studio. Follow this [link](https://github.com/markglibres/dotnetcore-service-template/wiki/API) to get started.
