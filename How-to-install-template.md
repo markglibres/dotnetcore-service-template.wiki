@@ -12,7 +12,7 @@
  ``` 
  4. Install using dotnet new
  ```
-  dotnet new --install .\src\templates\
+  dotnet new --install src/templates/
  ```
 
 # How to use template
